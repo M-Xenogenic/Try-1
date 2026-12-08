@@ -1,0 +1,61 @@
+यह रहा आपकी लेजर ट्रैकिंग वेबसाइट का पूरा कोड, फ़ाइल नामों के साथ:
+सबसे पहले, HTML फ़ाइल 'index.html':
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Ledger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Account Ledger</h1>
+        <div class="opening-section">
+            <label for="openingBalance">Opening Balance:</label>
+            <input type="number" id="openingBalance" step="0.01" placeholder="0.00">
+            <button onclick="setOpeningBalance()">Set Opening Balance</button>
+        </div>
+        <form id="ledgerForm" class="entry-form">
+            <input type="date" id="date" required>
+            <input type="text" id="voucherNo" placeholder="Voucher No." required>
+            <input type="text" id="remarks" placeholder="Remarks / Particulars" required>
+            <input type="number" id="credit" step="0.01" placeholder="Credit (+)" min="0">
+            <input type="number" id="debit" step="0.01" placeholder="Debit (-)" min="0">
+            <button type="submit">Add Entry</button>
+        </form>
+        <div class="actions">
+            <button onclick="exportCSV()" class="secondary">Export CSV</button>
+            <button onclick="clearAll()" class="danger">Clear All Data</button>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Voucher No.</th>
+                        <th>Remarks</th>
+                        <th>Credit (+)</th>
+                        <th>Debit (-)</th>
+                        <th>Balance</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="ledgerBody"></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><strong>Totals & Final Balance</strong></td>
+                        <td id="totalCredit">0.00</td>
+                        <td id="totalDebit">0.00</td>
+                        <td id="finalBalance">0.00</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+        
