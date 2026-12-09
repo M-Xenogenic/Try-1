@@ -1,21 +1,22 @@
 :root {
-  --bg-primary: #0f172a;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --accent-green: #10b981;
-  --accent-blue: #3b82f6;
-  --card-bg: rgba(30, 41, 59, 0.7;
-  --border-color: rgba(255, 255, 255, 0.1;
+  --bg-primary: #0f172a; /* Main dark background */
+  --bg-gradient: #1e1b4b; /* Secondary background gradient anchor */
+  --text-primary: #f8fafc; /* Primary text color */
+  --text-secondary: #94a3b8; /* Secondary/muted text color */
+  --accent-green: #10b981; /* Positive numbers and badges */
+  --accent-blue: #3b82f6; /* Hover effects and borders */
+  --card-bg: rgba(30, 41, 59, 0.7); /* Card container background */
+  --border-color: rgba(255, 255, 255, 0.1); /* Subtle borders */
 }
 
-* {
+* { {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
 body {
-  background: linear-gradient(135deg, var(--bg-primary) 0%, #1e1b4b 100%);
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-gradient) 100%);
   color: var(--text-primary);
   font-family: 'Inter', system-ui, sans-serif;
   min-height: 100vh;
